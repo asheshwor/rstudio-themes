@@ -25,7 +25,7 @@ rstudioapi::addTheme("https://raw.githubusercontent.com/asheshwor/rstudio-themes
 <img src="img/charcoal-dark.png" alt="image showcasing charcoal-dark theme color palette" height="500"/>
 
 ```r
-rstudioapi::addTheme("https://raw.githubusercontent.com/asheshwor/rstudio-themes/main/files/prayerflags-dark.rstheme", apply = TRUE)
+rstudioapi::addTheme("https://raw.githubusercontent.com/asheshwor/rstudio-themes/main/files/charcoal-dark.rstheme", apply = TRUE)
 ```
 
 ## Light Themes
